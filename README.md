@@ -218,3 +218,7 @@ Infection is deferred because it does not directly support Nette Tester. Adoptio
 ## Publishing a release
 
 Commit `.github/release.json` and `docs/releases/<tag>.md` with the requested version. The Release workflow publishes only after the request reaches `main` and Tests plus API compatibility succeed on that commit. It leaves existing tags unchanged.
+
+## License
+
+The [project license](LICENSE) keeps the BSD 3-Clause terms and excludes Anthropic and the other parties listed in Part I. The two parts apply together.

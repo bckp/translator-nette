@@ -6,7 +6,7 @@
         "nette"
     ],
     "homepage": "https://github.com/bckp/translator-nette",
-    "license": "BSD-3-Clause",
+    "license": "LicenseRef-BSD-3-Clause-NoClaude-1.0",
     "authors": [
         {
             "name": "Radovan Kepák",

@@ -2,7 +2,7 @@
     "name": "bckp/translator-nette-bc-tools",
     "description": "Isolated API compatibility tooling",
     "type": "project",
-    "license": "BSD-3-Clause",
+    "license": "LicenseRef-BSD-3-Clause-NoClaude-1.0",
     "require": {
         "php": "^8.4",
         "roave/backward-compatibility-check": "^8.23"
